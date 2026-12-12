@@ -1,6 +1,6 @@
 cask "lifedash" do
-  version "2.21.1"
-  sha256 "caf382afad1e2019d29c54eddf4b7b51df2ae17e804826294a1e2a5a0c2141b8"
+  version "2.22.0"
+  sha256 "d869263d9ee75b7fd43cb9edb7542b0ec728312c4b87d6f51b1d11fec610cfd1"
 
   url "https://github.com/Lab-51/lifedash/releases/download/v#{version}/LifeDash-#{version}-mac-arm64.dmg"
   name "LifeDash"
